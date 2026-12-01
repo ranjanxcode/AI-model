@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & Editor Files
+.DS_Store
+.vscode/
+
+# Generated Runtime / Audio / Chat History Files
+data/ChatLog.json
+Data\\ChatLog.json
+data/speech.mp3
+Data/speech.mp3
+data/Voice.html
+Data/Voice.html
+test.mp3
